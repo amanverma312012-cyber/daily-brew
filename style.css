@@ -1,0 +1,186 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #faf7f2;
+  color: #30251f;
+  line-height: 1.6;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 8%;
+  background: #fff;
+}
+
+.logo {
+  font-size: 23px;
+  font-weight: bold;
+  color: #30251f;
+  text-decoration: none;
+}
+
+.logo span {
+  color: #bd7540;
+}
+
+nav {
+  display: flex;
+  gap: 25px;
+}
+
+nav a {
+  color: #30251f;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+nav a:hover {
+  color: #bd7540;
+}
+
+.hero {
+  min-height: 520px;
+  display: flex;
+  align-items: center;
+  padding: 70px 10%;
+  background:
+    linear-gradient(90deg, #211710dd, #21171066),
+    url("https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=1600")
+    center/cover;
+  color: white;
+}
+
+.hero-content {
+  max-width: 550px;
+}
+
+.tagline {
+  color: #bd7540;
+  font-weight: bold;
+  letter-spacing: 3px;
+  font-size: 12px;
+  margin-bottom: 14px;
+}
+
+.hero h1 {
+  font-size: clamp(42px, 6vw, 68px);
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+
+.hero-content > p:not(.tagline) {
+  margin-bottom: 28px;
+  font-size: 17px;
+}
+
+.btn {
+  display: inline-block;
+  background: #bd7540;
+  color: white;
+  padding: 13px 25px;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.btn:hover {
+  background: #96572d;
+}
+
+.about, .menu, .contact {
+  text-align: center;
+  padding: 85px 8%;
+}
+
+.about h2, .menu h2, .contact h2 {
+  font-size: 34px;
+  margin-bottom: 18px;
+}
+
+.about > p:last-child,
+.contact > p:not(.tagline) {
+  max-width: 650px;
+  margin: auto;
+  color: #71665d;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.menu-card {
+  background: white;
+  padding: 35px 20px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px #0000000c;
+}
+
+.menu-icon {
+  font-size: 40px;
+  margin-bottom: 12px;
+}
+
+.menu-card h3 {
+  margin-bottom: 10px;
+}
+
+.menu-card p {
+  color: #71665d;
+  margin-bottom: 15px;
+}
+
+.menu-card strong {
+  color: #bd7540;
+}
+
+.contact .btn {
+  margin-top: 22px;
+}
+
+footer {
+  text-align: center;
+  background: #30251f;
+  color: white;
+  padding: 25px;
+}
+
+@media (max-width: 700px) {
+  .header {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px;
+  }
+
+  .hero {
+    min-height: 450px;
+    padding: 55px 7%;
+  }
+
+  .menu-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about, .menu, .contact {
+    padding: 60px 7%;
+  }
+}
